@@ -235,13 +235,14 @@ body::after {
   font-weight: 300;
 }
 
+/* --- UPDATED: Professional & Small Hero Title --- */
 .hero-title {
-  font-size: 4rem;
-  font-weight: 700;
+  font-size: 2.5rem; /* Smaller size */
+  font-weight: 500;  /* Medium weight (Clean/Professional) */
   margin-bottom: 20px;
-  line-height: 1.1;
-  letter-spacing: -2px;
-  background: linear-gradient(to right, #fff, #a0a0a0);
+  line-height: 1.2;
+  letter-spacing: 0.5px; /* Slight tracking for elegance */
+  background: linear-gradient(to right, #ffffff, #b3b3b3); /* Softer Gradient */
   -webkit-background-clip: text;
   color: transparent;
 }
@@ -570,7 +571,8 @@ body::after {
     text-align: center;
   }
 
-  .hero-title { font-size: 2.5rem; }
+  /* Adjusted for mobile size as well */
+  .hero-title { font-size: 2rem; }
 
   .nav-menu {
     position: fixed; top: 0; right: 0;
