@@ -364,6 +364,9 @@ body::after {
   overflow: hidden;
   transition: all 0.4s ease;
   font-weight: 600;
+  /* Added for link compatibility */
+  text-decoration: none;
+  display: inline-block;
 }
 
 .glow-genz-button:hover {
