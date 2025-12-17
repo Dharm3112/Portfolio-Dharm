@@ -67,7 +67,13 @@ function initScrollSpy() {
 
 function initTypingEffect() {
     const typingText = document.getElementById('typing-text');
-    const phrases = ['Full Stack Developer', 'UI/UX Designer', 'Minimalist Coder'];
+    const phrases = [
+    'Full Stack Developer',
+    'Python Specialist',
+    'AI/ML Engineer',
+    'Data Science Enthusiast',
+    'Django Backend Dev'
+];
 
     let currentPhraseIndex = 0;
     let currentCharIndex = 0;
