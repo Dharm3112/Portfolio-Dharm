@@ -26,7 +26,8 @@ html {
 }
 
 body {
-  font-family: 'Outfit', 'Inter', sans-serif;
+  /* CHANGED: Switched to 'Inter' for a more professional look */
+  font-family: 'Inter', 'Segoe UI', sans-serif;
   background: var(--bg-1);
   color: var(--text-main);
   line-height: 1.6;
@@ -230,23 +231,22 @@ body::after {
 
 .greeting {
   color: var(--text-muted);
-  font-size: 1.2rem;
+  font-size: 1.4rem;
   margin-bottom: 10px;
   font-weight: 300;
 }
 
-/* --- UPDATED: Professional & Small Hero Title --- */
 .hero-title {
-  font-size: 2.5rem; /* Smaller size */
-  font-weight: 500;  /* Medium weight (Clean/Professional) */
+    font-size: 3rem;
+    font-family: 'Inter', sans-serif;
+  font-weight: 1000;
   margin-bottom: 20px;
   line-height: 1.2;
-  letter-spacing: 0.5px; /* Slight tracking for elegance */
-  background: linear-gradient(to right, #ffffff, #b3b3b3); /* Softer Gradient */
+  letter-spacing: 0.5px;
+  background: linear-gradient(to right, #ffffff, #b3b3b3);
   -webkit-background-clip: text;
   color: transparent;
 }
-
 .cursor {
   color: var(--accent);
   animation: blink 1s infinite;
